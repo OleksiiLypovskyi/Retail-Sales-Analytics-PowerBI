@@ -1,47 +1,29 @@
 # Retail Sales Analytics Dashboard (Power BI)
 
-## 📌 Project Overview
-An interactive Power BI analytical solution designed to track, evaluate, and forecast retail sales performance across multiple store locations, brands, and product categories. The dashboard provides comprehensive visibility into financial metrics, plan-versus-fact execution, historical comparisons and customer behavior analytics.
+## Overview
+An interactive multi-page Power BI report built to analyze retail sales performance, plan-vs-actual execution, year-over-year comparisons, inventory balances, and customer segments across 12 stores (Kyiv, Dnipro, and Kharkiv).
 
-* **Language / Interface:** Ukrainian
-* **Domain:** Retail & Sales Analytics
+- **Interface language:** Ukrainian
+- **Domain:** Retail & Sales Reporting
+- **Context:** Portfolio / training BI project (certificate project, Laba)
 
----
+## Tools & Stack
+- **Power BI Desktop:** Power Query (data cleansing, shaping), star-schema modeling, DAX measures (SPLY, shares, variances)
+- **Source format:** Tabular exports (stores, products, plans, expenses, customers)
 
-## 🛠 Tools & Tech Stack
-* **Power BI Desktop** (Data Modeling, Power Query, DAX)
-* **Data Transformation:** Data cleansing, relationship modeling (Star schema), calculated columns, and complex DAX measures.
-* **Data Sources:** Structured relational data (Excel/CSV/Database exports covering store performance, product catalogs, customer demographics, and financial plans).
+## Report Pages
+1. **Navigation / Overview:** Filter controls (year, date range, store hierarchy, currency switcher: UAH, USD, EUR) and page routing.
+2. **Sales Dynamics (Валюта / Товар):** Monthly sales trends across brands (Adidas, Nike, Puma, Reebok) and categories (Footwear, Outerwear, Headwear, Underwear, Accessories).
+3. **Plan-vs-Fact (План-факт):** Planned vs. actual sales, net profit, and store-level expenses (payroll, utilities, supplies, other costs).
+4. **Historical Statistics (Статистика за минулі роки):** Year-over-year tracking using SPLY metrics and revenue shares by city and store.
+5. **Customer Analytics (Клієнти):** Top 20 customers, average check trends, and demographic slicers (age group, gender, occupation, channel).
+6. **Inventory (Залишки товарів):** Stock balance breakdown by store and category.
 
----
+## Preview
+- Exported report: [Project.pdf](./Project.pdf)
+- Certificate: [Laba_PowerBI_Certificate.pdf](./Laba_PowerBI_Certificate.pdf)
 
-## 📊 Key Dashboard Pages & Features
-The report is structured into several interconnected analytical views accessible via a navigation menu:
-
-1. **Overview / Start Page:** High-level summary navigation hub allowing quick filtering by year, date ranges, store locations, and currencies (EUR, USD, UAH).
-2. **Sales Dynamics (Валюта / Товар):** 
-   * Monthly sales trends broken down by brands (Adidas, Nike, Puma, Reebok) and categories (Footwear, Outerwear, Headwear, Underwear, Accessories).
-   * Interactive currency switcher.
-3. **Plan-vs-Fact Performance (План-факт):** 
-   * Comparative analysis of planned targets against actual sales and net profit across individual stores (Stores #1–12) and expense categories (Salaries, Utilities, Supplies, etc.).
-4. **Historical Statistics (Статистика за минулі роки):** 
-   * Year-over-year performance analysis utilizing **SPLY (Same Period Last Year)** metrics to evaluate growth and percentage share by cities (Kyiv, Dnipro, Kharkiv) and stores.
-5. **Customer Analytics (Клієнти):** 
-   * Top 20 customers breakdown alongside demographic filters (Occupation, Acquisition Channel, Age Group, Gender) and average check analysis.
-6. **Inventory Tracking (Залишки товарів):** 
-   * Stock levels monitoring across categories and store locations.
-
----
-
-## 🖼 Dashboard Preview
-You can view the full exported report in PDF format directly in this repository: **[Project.pdf](./Project.pdf)**
-
----
-
-## 💡 Key Insights & Business Value
-* **Regional Performance:** Identified that Kyiv stores generate the majority of total revenue (~57.5%), with strong baseline contributions from regional hubs in Kharkiv and Dnipro.
-* **Brand Contribution:** Tracked multi-year dynamics for key sports brands, highlighting top revenue drivers in footwear and apparel categories.
-* **Budget Control:** Automated the tracking of store-level expenses (salaries, operational costs) against financial targets to optimize net profitability.
-
----
-*Created as part of portfolio analytical projects.*
+## Key Takeaways
+- **City concentration:** Kyiv stores account for roughly 57.5% of total revenue in the reported view, ahead of Kharkiv and Dnipro.
+- **Multi-dimension tracking:** Combines commercial KPIs (revenue, SPLY, shares) with operational cost tables in one navigation flow.
+- **Known limitations:** Exported PDF views reflect static filter states and include minor formatting/label quirks inherited from the course template.
